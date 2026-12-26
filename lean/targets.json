@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "3c2a336373a8934fb5d3a137997d90b0e7659bf3175db976ba1bd424600bb8df",
-      "source": {
-        "revision": "eaa0931bda2c7a200712ccae4a91a3ae46211fc2",
-        "path": "README.md",
-        "sha256": "93b4315dc137f06d2fe149e0f3dd4da30a1cd30c610b281574616d3375fc2c45",
-        "authors": [
-          "Felix Huber"
-        ],
-        "locator": "Felix Huber, OEIS A394634, revision fifty six, lines four through six, the name, chain definition and conjecture in the second comment.",
-        "prior_credit": "Felix Huber proposed this conjecture in his original contribution to A394634, revision fifty four."
-      },
       "reading": {
         "en": {
           "statement": "For $k\\ge0$, row $k$ of Pascal’s triangle has entries $\\binom{k}{j}$ for $0\\le j\\le k$. A chain of length $r$ consists of $r$ distinct values from one row, in an order $x_1\\mid x_2\\mid\\cdots\\mid x_r$. Write $H(k)$ for the maximum possible length in row $k$.\n\nFor every integer $n\\ge1$, there is an integer $k\\ge0$ for which $H(k)=n$.",
@@ -35,7 +23,43 @@
           "title": "杨辉三角单行的最长整除链能否取遍所有正整数长度",
           "value": "这个猜想要求每个长度都能恰好成为某行的最大值，包括最大值跳跃时可能略过的长度。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "Length one is allowed and occurs at row zero. The exclusion of longer chains is part of the conclusion.",
+        "correspondence": {
+          "conclusion": "Each positive length is exactly the maximum in at least one row.",
+          "correspondence": "A function on a finite index set lists the chosen values. Injectivity forbids repeated values. Divisibility of all earlier terms into later ones is equivalent to the successive tests by transitivity. The height predicate combines attainment with the upper bound. The sentinel is excluded exactly when such a row exists.",
+          "definitions": "Natural row indices including zero, column indices through the row index, positive lengths and distinct binomial values.",
+          "hypotheses": "Repeated values in symmetric positions may be used only once. A row must contain a chain of length $n$ and no longer chain. Equivalently, the first such row index $a(n)$ is nonnegative under the convention $a(n)=-1$ for a missing length.",
+          "reviewer": "site-review-7GSHWpMRUtKnnk03ijF4HB8WYBKuS4Bfd5PWe8D9M2I",
+          "scope": "Length one is allowed and occurs at row zero. The exclusion of longer chains is part of the conclusion.",
+          "source_statement": "For $k\\ge0$, row $k$ of Pascal’s triangle has entries $\\binom{k}{j}$ for $0\\le j\\le k$. A chain of length $r$ consists of $r$ distinct values from one row, in an order $x_1\\mid x_2\\mid\\cdots\\mid x_r$. Write $H(k)$ for the maximum possible length in row $k$.\n\nFor every integer $n\\ge1$, there is an integer $k\\ge0$ for which $H(k)=n$."
+        },
+        "dependencies": "Natural numbers, binomial coefficients, finite index types, lists, injectivity, order and divisibility.",
+        "domains": "Natural row indices including zero, column indices through the row index, positive lengths and distinct binomial values.",
+        "evidence": {
+          "audit_sha256": "af8d7b8803dfa55b1e7f39f6f289e958b5a90278b6db51ba346ae16b16f7450b",
+          "owner_pull_request": 1,
+          "proposal_sha256": "146d9e233e8f07f063121941190fbff4bac5993b84f05443bd2d573467067e01"
+        },
+        "nonvacuity": "Row zero contains one. Row five has the three distinct entries of the first worked example.",
+        "preparer": "site-publication-eaa0931bda2c7a200712ccae4a91a3ae46211fc2",
+        "reviewer": "site-review-7GSHWpMRUtKnnk03ijF4HB8WYBKuS4Bfd5PWe8D9M2I",
+        "source_sha256": "93b4315dc137f06d2fe149e0f3dd4da30a1cd30c610b281574616d3375fc2c45",
+        "target_digest": "3c2a336373a8934fb5d3a137997d90b0e7659bf3175db976ba1bd424600bb8df"
+      },
+      "source": {
+        "authors": [
+          "Felix Huber"
+        ],
+        "locator": "Felix Huber, OEIS A394634, revision fifty six, lines four through six, the name, chain definition and conjecture in the second comment.",
+        "path": "README.md",
+        "prior_credit": "Felix Huber proposed this conjecture in his original contribution to A394634, revision fifty four.",
+        "revision": "eaa0931bda2c7a200712ccae4a91a3ae46211fc2",
+        "sha256": "93b4315dc137f06d2fe149e0f3dd4da30a1cd30c610b281574616d3375fc2c45"
+      },
+      "state": "ready",
+      "target_digest": "3c2a336373a8934fb5d3a137997d90b0e7659bf3175db976ba1bd424600bb8df"
     }
   }
 }
