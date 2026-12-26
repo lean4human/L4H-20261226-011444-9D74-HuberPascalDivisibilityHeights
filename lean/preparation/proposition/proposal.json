@@ -1,0 +1,111 @@
+{
+  "clauses": [
+    {
+      "excerpt": "from a row of Pascal's triangle",
+      "id": "entries",
+      "lean_fragment": "∀ i, ∃ j : ℕ, j ≤ k ∧ x i = k.choose j",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "x_1, ..., x_r",
+      "id": "length",
+      "lean_fragment": "x : Fin r → ℕ",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "distinct entries",
+      "id": "distinct",
+      "lean_fragment": "Function.Injective x",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "x_1 | x_2 | ... | x_r",
+      "id": "divides",
+      "lean_fragment": "∀ i j, i < j → x i ∣ x j",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "maximum length of a divisibility chain",
+      "id": "maximum",
+      "lean_fragment": "huberChain k n ∧ ∀ r : ℕ, huberChain k r → r ≤ n",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "a(n) >= 0",
+      "id": "exists",
+      "lean_fragment": "∀ n : ℕ, 1 ≤ n → ∃ k : ℕ, huberHeight k n",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "or -1 if no such k exists",
+      "id": "missing",
+      "lean_fragment": "∃ k : ℕ, huberHeight k n",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-eaa0931bda2c7a200712ccae4a91a3ae46211fc2",
+  "reading": {
+    "en": {
+      "contribution": "The conjecture asks for every exact maximum, including lengths that might be skipped when the maximum jumps.",
+      "credit": "Felix Huber proposed this conjecture in his original contribution to A394634, revision fifty four.",
+      "motivation": "The first row of height five precedes the first row of height four. Which heights can occur when the order of first appearances is irregular?",
+      "statement": "For $k\\ge0$, row $k$ of Pascal’s triangle has entries $\\binom{k}{j}$ for $0\\le j\\le k$. A chain of length $r$ consists of $r$ distinct values from one row, in an order $x_1\\mid x_2\\mid\\cdots\\mid x_r$. Write $H(k)$ for the maximum possible length in row $k$.\n\nFor every integer $n\\ge1$, there is an integer $k\\ge0$ for which $H(k)=n$.",
+      "title": "Does every positive length occur as the longest divisibility chain in a row of Pascal’s triangle?"
+    },
+    "zh": {
+      "contribution": "这个猜想要求每个长度都能恰好成为某行的最大值，包括最大值跳跃时可能略过的长度。",
+      "credit": "Felix Huber 在 A394634 第五十四版首次提出了这个猜想。",
+      "motivation": "最大长度五比最大长度四更早出现。既然这些长度首次出现的次序会颠倒，会不会有某个长度一直缺席？",
+      "statement": "杨辉三角的第 $k$ 行由 $\\binom{k}{j}$ 组成，其中 $k\\ge0$ 且 $0\\le j\\le k$。从同一行选出 $r$ 个互不相同的数值，排成 $x_1\\mid x_2\\mid\\cdots\\mid x_r$，称为长度为 $r$ 的整除链。记第 $k$ 行的最大链长为 $H(k)$。\n\n对每个整数 $n\\ge1$，都存在整数 $k\\ge0$ 使 $H(k)=n$。",
+      "title": "杨辉三角单行的最长整除链能否取遍所有正整数长度"
+    }
+  },
+  "repository": "lean4human/L4H-20261226-011444-9D74-HuberPascalDivisibilityHeights",
+  "review_scope": {
+    "boundary_cases": "Length one is allowed and occurs at row zero. The exclusion of longer chains is part of the conclusion.",
+    "correspondence": {
+      "conclusion": "Each positive length is exactly the maximum in at least one row.",
+      "correspondence": "A function on a finite index set lists the chosen values. Injectivity forbids repeated values. Divisibility of all earlier terms into later ones is equivalent to the successive tests by transitivity. The height predicate combines attainment with the upper bound. The sentinel is excluded exactly when such a row exists.",
+      "definitions": "Natural row indices including zero, column indices through the row index, positive lengths and distinct binomial values.",
+      "hypotheses": "Repeated values in symmetric positions may be used only once. A row must contain a chain of length $n$ and no longer chain. Equivalently, the first such row index $a(n)$ is nonnegative under the convention $a(n)=-1$ for a missing length.",
+      "reviewer": "site-review-7GSHWpMRUtKnnk03ijF4HB8WYBKuS4Bfd5PWe8D9M2I",
+      "scope": "Length one is allowed and occurs at row zero. The exclusion of longer chains is part of the conclusion.",
+      "source_statement": "For $k\\ge0$, row $k$ of Pascal’s triangle has entries $\\binom{k}{j}$ for $0\\le j\\le k$. A chain of length $r$ consists of $r$ distinct values from one row, in an order $x_1\\mid x_2\\mid\\cdots\\mid x_r$. Write $H(k)$ for the maximum possible length in row $k$.\n\nFor every integer $n\\ge1$, there is an integer $k\\ge0$ for which $H(k)=n$."
+    },
+    "dependencies": "Natural numbers, binomial coefficients, finite index types, lists, injectivity, order and divisibility.",
+    "domains": "Natural row indices including zero, column indices through the row index, positive lengths and distinct binomial values.",
+    "nonvacuity": "Row zero contains one. Row five has the three distinct entries of the first worked example.",
+    "preparer": "site-publication-eaa0931bda2c7a200712ccae4a91a3ae46211fc2",
+    "reviewer": "site-review-7GSHWpMRUtKnnk03ijF4HB8WYBKuS4Bfd5PWe8D9M2I",
+    "source_sha256": "93b4315dc137f06d2fe149e0f3dd4da30a1cd30c610b281574616d3375fc2c45",
+    "target_digest": "3c2a336373a8934fb5d3a137997d90b0e7659bf3175db976ba1bd424600bb8df"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Felix Huber"
+    ],
+    "locator": "Felix Huber, OEIS A394634, revision fifty six, lines four through six, the name, chain definition and conjecture in the second comment.",
+    "path": "README.md",
+    "prior_credit": "Felix Huber proposed this conjecture in his original contribution to A394634, revision fifty four.",
+    "revision": "eaa0931bda2c7a200712ccae4a91a3ae46211fc2",
+    "sha256": "93b4315dc137f06d2fe149e0f3dd4da30a1cd30c610b281574616d3375fc2c45"
+  },
+  "source_digest": "93b4315dc137f06d2fe149e0f3dd4da30a1cd30c610b281574616d3375fc2c45",
+  "sources": {
+    "README.md": {
+      "sha256": "93b4315dc137f06d2fe149e0f3dd4da30a1cd30c610b281574616d3375fc2c45"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Data.Nat.Choose.Basic\n\ndef huberChain (k r : ℕ) : Prop :=\n  ∃ x : Fin r → ℕ, Function.Injective x ∧\n    (∀ i, ∃ j : ℕ, j ≤ k ∧ x i = k.choose j) ∧\n    ∀ i j, i < j → x i ∣ x j\n\ndef huberHeight (k n : ℕ) : Prop :=\n  huberChain k n ∧ ∀ r : ℕ, huberChain k r → r ≤ n\n\ndef wishpool_target_prop : Prop :=\n  ∀ n : ℕ, 1 ≤ n → ∃ k : ℕ, huberHeight k n\n",
+    "state": "preparing",
+    "target_digest": "3c2a336373a8934fb5d3a137997d90b0e7659bf3175db976ba1bd424600bb8df"
+  },
+  "target_id": "proposition"
+}
