@@ -9,5 +9,33 @@
   "harness_revision": "c3cc674c329f4bbd68aeccbe70e4f853dbaeba06",
   "repository": "lean4human/L4H-20261226-011444-9D74-HuberPascalDivisibilityHeights",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "3c2a336373a8934fb5d3a137997d90b0e7659bf3175db976ba1bd424600bb8df",
+      "source": {
+        "revision": "eaa0931bda2c7a200712ccae4a91a3ae46211fc2",
+        "path": "README.md",
+        "sha256": "93b4315dc137f06d2fe149e0f3dd4da30a1cd30c610b281574616d3375fc2c45",
+        "authors": [
+          "Felix Huber"
+        ],
+        "locator": "Felix Huber, OEIS A394634, revision fifty six, lines four through six, the name, chain definition and conjecture in the second comment.",
+        "prior_credit": "Felix Huber proposed this conjecture in his original contribution to A394634, revision fifty four."
+      },
+      "reading": {
+        "en": {
+          "statement": "For $k\\ge0$, row $k$ of Pascal’s triangle has entries $\\binom{k}{j}$ for $0\\le j\\le k$. A chain of length $r$ consists of $r$ distinct values from one row, in an order $x_1\\mid x_2\\mid\\cdots\\mid x_r$. Write $H(k)$ for the maximum possible length in row $k$.\n\nFor every integer $n\\ge1$, there is an integer $k\\ge0$ for which $H(k)=n$.",
+          "title": "Does every positive length occur as the longest divisibility chain in a row of Pascal’s triangle?",
+          "value": "The conjecture asks for every exact maximum, including lengths that might be skipped when the maximum jumps."
+        },
+        "zh": {
+          "statement": "杨辉三角的第 $k$ 行由 $\\binom{k}{j}$ 组成，其中 $k\\ge0$ 且 $0\\le j\\le k$。从同一行选出 $r$ 个互不相同的数值，排成 $x_1\\mid x_2\\mid\\cdots\\mid x_r$，称为长度为 $r$ 的整除链。记第 $k$ 行的最大链长为 $H(k)$。\n\n对每个整数 $n\\ge1$，都存在整数 $k\\ge0$ 使 $H(k)=n$。",
+          "title": "杨辉三角单行的最长整除链能否取遍所有正整数长度",
+          "value": "这个猜想要求每个长度都能恰好成为某行的最大值，包括最大值跳跃时可能略过的长度。"
+        }
+      }
+    }
+  }
 }
