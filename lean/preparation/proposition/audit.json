@@ -1,0 +1,97 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The witness must use binomial coefficients with a column no larger than the witness row. Length one is attained in row zero by its unique entry one. The offset excludes height zero, since each row contains a positive entry.",
+      "clause": "entries",
+      "conclusion": "The witness must use binomial coefficients with a column no larger than the witness row. There must be a row attaining exactly the specified maximum. The existence of an n-element chain inside a row with greater height does not suffice.",
+      "definitions": "The witness must use binomial coefficients with a column no larger than the witness row. The chain predicate uses injective selection from one row, with divisibility in order. The height predicate combines a chain of exactly n with an upper bound on every chain length.",
+      "dependencies": "The witness must use binomial coefficients with a column no larger than the witness row. Well ordering translates a nonempty set of witness rows to its least member. No sentinel arithmetic, growth estimate or termination of the Maple search is assumed.",
+      "hypotheses": "The witness must use binomial coefficients with a column no larger than the witness row. The only restriction on the requested height is positivity. Witness coefficients come from in-range columns of the same row.",
+      "nonvacuity": "The witness must use binomial coefficients with a column no larger than the witness row. The finite list of observed heights supplies nontrivial instances, while the quantifier includes all larger lengths for which a row is still required.",
+      "quantifiers": "The witness must use binomial coefficients with a column no larger than the witness row. Each positive natural length has its own existential row. The target places the bound on the length before the existential row binder and places no uniform bound on rows.",
+      "scope_and_credit": "The witness must use binomial coefficients with a column no larger than the witness row. Felix Huber introduced the exact-height conjecture in revision 54. The related antichain and multiple-entry sequences concern different conditions.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The finite domain Fin r counts positions, so an r-element chain has exactly r different entries. Length one is attained in row zero by its unique entry one. The offset excludes height zero, since each row contains a positive entry.",
+      "clause": "length",
+      "conclusion": "The finite domain Fin r counts positions, so an r-element chain has exactly r different entries. There must be a row attaining exactly the specified maximum. The existence of an n-element chain inside a row with greater height does not suffice.",
+      "definitions": "The finite domain Fin r counts positions, so an r-element chain has exactly r different entries. The chain predicate uses injective selection from one row, with divisibility in order. The height predicate combines a chain of exactly n with an upper bound on every chain length.",
+      "dependencies": "The finite domain Fin r counts positions, so an r-element chain has exactly r different entries. Well ordering translates a nonempty set of witness rows to its least member. No sentinel arithmetic, growth estimate or termination of the Maple search is assumed.",
+      "hypotheses": "The finite domain Fin r counts positions, so an r-element chain has exactly r different entries. The only restriction on the requested height is positivity. Witness coefficients come from in-range columns of the same row.",
+      "nonvacuity": "The finite domain Fin r counts positions, so an r-element chain has exactly r different entries. The finite list of observed heights supplies nontrivial instances, while the quantifier includes all larger lengths for which a row is still required.",
+      "quantifiers": "The finite domain Fin r counts positions, so an r-element chain has exactly r different entries. Each positive natural length has its own existential row. The target places the bound on the length before the existential row binder and places no uniform bound on rows.",
+      "scope_and_credit": "The finite domain Fin r counts positions, so an r-element chain has exactly r different entries. Felix Huber introduced the exact-height conjecture in revision 54. The related antichain and multiple-entry sequences concern different conditions.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The injection from positions to values prevents symmetric copies of a coefficient from being counted twice. Length one is attained in row zero by its unique entry one. The offset excludes height zero, since each row contains a positive entry.",
+      "clause": "distinct",
+      "conclusion": "The injection from positions to values prevents symmetric copies of a coefficient from being counted twice. There must be a row attaining exactly the specified maximum. The existence of an n-element chain inside a row with greater height does not suffice.",
+      "definitions": "The injection from positions to values prevents symmetric copies of a coefficient from being counted twice. The chain predicate uses injective selection from one row, with divisibility in order. The height predicate combines a chain of exactly n with an upper bound on every chain length.",
+      "dependencies": "The injection from positions to values prevents symmetric copies of a coefficient from being counted twice. Well ordering translates a nonempty set of witness rows to its least member. No sentinel arithmetic, growth estimate or termination of the Maple search is assumed.",
+      "hypotheses": "The injection from positions to values prevents symmetric copies of a coefficient from being counted twice. The only restriction on the requested height is positivity. Witness coefficients come from in-range columns of the same row.",
+      "nonvacuity": "The injection from positions to values prevents symmetric copies of a coefficient from being counted twice. The finite list of observed heights supplies nontrivial instances, while the quantifier includes all larger lengths for which a row is still required.",
+      "quantifiers": "The injection from positions to values prevents symmetric copies of a coefficient from being counted twice. Each positive natural length has its own existential row. The target places the bound on the length before the existential row binder and places no uniform bound on rows.",
+      "scope_and_credit": "The injection from positions to values prevents symmetric copies of a coefficient from being counted twice. Felix Huber introduced the exact-height conjecture in revision 54. The related antichain and multiple-entry sequences concern different conditions.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "All earlier-to-later divisibility relations express the chain because divisibility is transitive. Length one is attained in row zero by its unique entry one. The offset excludes height zero, since each row contains a positive entry.",
+      "clause": "divides",
+      "conclusion": "All earlier-to-later divisibility relations express the chain because divisibility is transitive. There must be a row attaining exactly the specified maximum. The existence of an n-element chain inside a row with greater height does not suffice.",
+      "definitions": "All earlier-to-later divisibility relations express the chain because divisibility is transitive. The chain predicate uses injective selection from one row, with divisibility in order. The height predicate combines a chain of exactly n with an upper bound on every chain length.",
+      "dependencies": "All earlier-to-later divisibility relations express the chain because divisibility is transitive. Well ordering translates a nonempty set of witness rows to its least member. No sentinel arithmetic, growth estimate or termination of the Maple search is assumed.",
+      "hypotheses": "All earlier-to-later divisibility relations express the chain because divisibility is transitive. The only restriction on the requested height is positivity. Witness coefficients come from in-range columns of the same row.",
+      "nonvacuity": "All earlier-to-later divisibility relations express the chain because divisibility is transitive. The finite list of observed heights supplies nontrivial instances, while the quantifier includes all larger lengths for which a row is still required.",
+      "quantifiers": "All earlier-to-later divisibility relations express the chain because divisibility is transitive. Each positive natural length has its own existential row. The target places the bound on the length before the existential row binder and places no uniform bound on rows.",
+      "scope_and_credit": "All earlier-to-later divisibility relations express the chain because divisibility is transitive. Felix Huber introduced the exact-height conjecture in revision 54. The related antichain and multiple-entry sequences concern different conditions.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A chain of length greater than n refutes huberHeight k n even when the row has a shorter n-chain. Length one is attained in row zero by its unique entry one. The offset excludes height zero, since each row contains a positive entry.",
+      "clause": "maximum",
+      "conclusion": "A chain of length greater than n refutes huberHeight k n even when the row has a shorter n-chain. There must be a row attaining exactly the specified maximum. The existence of an n-element chain inside a row with greater height does not suffice.",
+      "definitions": "A chain of length greater than n refutes huberHeight k n even when the row has a shorter n-chain. The chain predicate uses injective selection from one row, with divisibility in order. The height predicate combines a chain of exactly n with an upper bound on every chain length.",
+      "dependencies": "A chain of length greater than n refutes huberHeight k n even when the row has a shorter n-chain. Well ordering translates a nonempty set of witness rows to its least member. No sentinel arithmetic, growth estimate or termination of the Maple search is assumed.",
+      "hypotheses": "A chain of length greater than n refutes huberHeight k n even when the row has a shorter n-chain. The only restriction on the requested height is positivity. Witness coefficients come from in-range columns of the same row.",
+      "nonvacuity": "A chain of length greater than n refutes huberHeight k n even when the row has a shorter n-chain. The finite list of observed heights supplies nontrivial instances, while the quantifier includes all larger lengths for which a row is still required.",
+      "quantifiers": "A chain of length greater than n refutes huberHeight k n even when the row has a shorter n-chain. Each positive natural length has its own existential row. The target places the bound on the length before the existential row binder and places no uniform bound on rows.",
+      "scope_and_credit": "A chain of length greater than n refutes huberHeight k n even when the row has a shorter n-chain. Felix Huber introduced the exact-height conjecture in revision 54. The related antichain and multiple-entry sequences concern different conditions.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The universal positive n and existential k express the conjecture on offset-one inputs without any imposed search bound. Length one is attained in row zero by its unique entry one. The offset excludes height zero, since each row contains a positive entry.",
+      "clause": "exists",
+      "conclusion": "The universal positive n and existential k express the conjecture on offset-one inputs without any imposed search bound. There must be a row attaining exactly the specified maximum. The existence of an n-element chain inside a row with greater height does not suffice.",
+      "definitions": "The universal positive n and existential k express the conjecture on offset-one inputs without any imposed search bound. The chain predicate uses injective selection from one row, with divisibility in order. The height predicate combines a chain of exactly n with an upper bound on every chain length.",
+      "dependencies": "The universal positive n and existential k express the conjecture on offset-one inputs without any imposed search bound. Well ordering translates a nonempty set of witness rows to its least member. No sentinel arithmetic, growth estimate or termination of the Maple search is assumed.",
+      "hypotheses": "The universal positive n and existential k express the conjecture on offset-one inputs without any imposed search bound. The only restriction on the requested height is positivity. Witness coefficients come from in-range columns of the same row.",
+      "nonvacuity": "The universal positive n and existential k express the conjecture on offset-one inputs without any imposed search bound. The finite list of observed heights supplies nontrivial instances, while the quantifier includes all larger lengths for which a row is still required.",
+      "quantifiers": "The universal positive n and existential k express the conjecture on offset-one inputs without any imposed search bound. Each positive natural length has its own existential row. The target places the bound on the length before the existential row binder and places no uniform bound on rows.",
+      "scope_and_credit": "The universal positive n and existential k express the conjecture on offset-one inputs without any imposed search bound. Felix Huber introduced the exact-height conjecture in revision 54. The related antichain and multiple-entry sequences concern different conditions.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "If no such k exists, the data convention sets a(n) to minus one. A witness k makes the set of rows nonempty and hence supplies a nonnegative minimum. Length one is attained in row zero by its unique entry one. The offset excludes height zero, since each row contains a positive entry.",
+      "clause": "missing",
+      "conclusion": "If no such k exists, the data convention sets a(n) to minus one. A witness k makes the set of rows nonempty and hence supplies a nonnegative minimum. There must be a row attaining exactly the specified maximum. The existence of an n-element chain inside a row with greater height does not suffice.",
+      "definitions": "If no such k exists, the data convention sets a(n) to minus one. A witness k makes the set of rows nonempty and hence supplies a nonnegative minimum. The chain predicate uses injective selection from one row, with divisibility in order. The height predicate combines a chain of exactly n with an upper bound on every chain length.",
+      "dependencies": "If no such k exists, the data convention sets a(n) to minus one. A witness k makes the set of rows nonempty and hence supplies a nonnegative minimum. Well ordering translates a nonempty set of witness rows to its least member. No sentinel arithmetic, growth estimate or termination of the Maple search is assumed.",
+      "hypotheses": "If no such k exists, the data convention sets a(n) to minus one. A witness k makes the set of rows nonempty and hence supplies a nonnegative minimum. The only restriction on the requested height is positivity. Witness coefficients come from in-range columns of the same row.",
+      "nonvacuity": "If no such k exists, the data convention sets a(n) to minus one. A witness k makes the set of rows nonempty and hence supplies a nonnegative minimum. The finite list of observed heights supplies nontrivial instances, while the quantifier includes all larger lengths for which a row is still required.",
+      "quantifiers": "If no such k exists, the data convention sets a(n) to minus one. A witness k makes the set of rows nonempty and hence supplies a nonnegative minimum. Each positive natural length has its own existential row. The target places the bound on the length before the existential row binder and places no uniform bound on rows.",
+      "scope_and_credit": "If no such k exists, the data convention sets a(n) to minus one. A witness k makes the set of rows nonempty and hence supplies a nonnegative minimum. Felix Huber introduced the exact-height conjecture in revision 54. The related antichain and multiple-entry sequences concern different conditions.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "146d9e233e8f07f063121941190fbff4bac5993b84f05443bd2d573467067e01",
+  "repository": "lean4human/L4H-20261226-011444-9D74-HuberPascalDivisibilityHeights",
+  "reviewer_operation": "site-review-7GSHWpMRUtKnnk03ijF4HB8WYBKuS4Bfd5PWe8D9M2I",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Lines 4 through 6 define the least row attaining an exact height, with a negative sentinel for nonexistence, and conjecture that the sentinel never arises on the positive offset. Natural-number well ordering equates a nonnegative first-row value with the existence of a row whose maximum is precisely the desired length.",
+  "source_digest": "93b4315dc137f06d2fe149e0f3dd4da30a1cd30c610b281574616d3375fc2c45",
+  "target_id": "proposition"
+}
